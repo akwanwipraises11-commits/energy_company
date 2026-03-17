@@ -1,0 +1,529 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    margin: 10px;
+    text-decoration: none;
+    color: #110a0a;
+    gap: 40px;
+}
+.navbar nav{
+    display: none;
+}
+
+.nav a{
+    margin: 0 14px;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav a:hover{
+color: #27ae60;
+transform: translateY(-2);
+}
+
+.contact{
+    background: #2ecc71;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.contact:hover{
+     background: #1f8a4d;
+    transform: translateY(-2);
+}
+
+    
+
+
+.intro{
+    height: 700px;
+    background: url(../images/Wind-Turbines03-1170x820.jpg);
+    display: flex;
+    align-items: center;
+    padding-left:10px;
+    color: #f4f4f4;
+    padding-right: 80px;
+    position: relative;
+}
+
+.intro text{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 400px;
+    align-items: flex-start;
+} 
+
+
+
+.subtittle{
+    font-size:14px ;
+    margin: 10px ;
+    letter-spacing: 1px;
+}
+
+.main{
+ font-size: 70px;
+ font-weight: bold;
+ line-height: 1.1;
+}
+
+
+.intro-cards{
+    position: relative;
+    right: 20px;
+    bottom: 70px;
+    width: 300px;
+    background: transparent;
+    padding: 10px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px;
+text-align: center;
+height: 200px;
+color: white;
+}
+
+.intro-cards p{
+    margin-top: 14px;
+    font-size: 14px;
+    color: #f8f5f5;
+    flex-direction: column;
+    gap: 14px;
+
+}
+
+.intro-cards img{
+    width: 300px;
+    border-radius: 10px;
+}
+
+.intro-buttons{
+    display: flex;
+    gap: 14px;
+    margin-top: 10px;
+    color: #e4e2e2;
+}
+
+
+.Info{
+
+    display: flex;
+    justify-content: space-around;
+    background: white;
+    padding: 70px;
+    margin-top:-40px ;
+    border-radius: 17px;
+    width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 20px;
+    position: absolute;
+    top: 600px;
+    right: -2px;
+    
+}
+
+
+
+
+.service-grid{
+ display: grid;
+ grid-template-columns: 1fr 1fr 1fr; 
+ gap: 4px;
+ padding: 40px 30px;
+ 
+}
+
+.service-tittle{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 70PX;
+}
+.card{
+    background: rgb(254, 254, 254);
+    padding: 70px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px;
+    width: 23;
+   transition: 0.3s;
+   cursor:pointer;
+   transform:translatey(-12px);
+
+    
+}
+
+.card:hover{
+    background: #e4e2e2;
+    color: white;
+    cursor: pointer;
+    box-shadow:  0 3px 10px ;
+}
+
+.solar-pannels{
+    display: flex;
+    align-items: center;
+    padding: 70px;
+    gap: 40px;
+}
+
+.solar text{
+    flex: 1;
+}
+
+.solar text h2{
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.solar-image img{
+    width: 90%;
+    border-radius: 12px;
+}
+
+.solar-cards{
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 10px;
+}
+
+.solar-cards:hover{
+    background: #e4e2e2;
+    color: white;
+    cursor: pointer;
+    box-shadow:  0 3px 10px ;
+    
+}
+
+.small card{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+.solar button{
+    background: #2ecc71;
+    color: #f4f4f4;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-bottom: 40px;
+    margin-top: 24px;
+
+}
+
+.solar text{
+    font-size: 40px;
+    margin-top: 20px;
+}
+
+.confidence h2{
+padding: 70px;
+background: #f7f7f7;
+}
+
+.confidence-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.confidence-header h2{
+    font-size: 20px;
+    width: 44%;
+    line-height: 1.3;
+}
+
+.confidence-header p{
+    width: 44%;
+    color: #666;
+    line-height: 1.4;
+}
+
+.confidence-container{
+    max-width: 1200px;
+    margin: auto;
+}
+
+.confidence text{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.confidence text  h2{
+    width: 40px;
+    font-size: 28px;
+}
+
+.confidence text p{
+    width: 40px;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.colaborators-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.circle{
+    width: 120px;
+    height: 120px;
+    border-radius: 70px;
+    background: #eaeaea;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+transition: 0.3s;
+}
+ .circle:hover{
+    background: #e4e2e2;
+    color: white;
+    cursor: pointer;
+    box-shadow:  0 3px 10px ;
+    
+ }
+
+ .gas-station{
+    padding:80px 8%;
+    background: white;
+    
+ }
+
+ .gas-tittle{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 70px;
+    flex: 1;
+ }
+
+ .station-container{
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    justify-content: flex-end;
+    height: 110px;
+    flex-wrap: wrap;
+
+ }
+
+ .station-image img{
+    width: 90%;
+    max-width: 550px;
+    border-radius: 12px;
+    margin-top: -200px;
+    margin-right: -140px;
+ }
+
+ .station-text{
+    flex: 1;
+    max-width: 400px;
+    margin-bottom: 10px;
+    
+ }
+
+ .station-text h3{
+margin-bottom: 10px;
+font-size: 18px;
+ }
+
+ .station-text p{
+    color: #110f0f;
+    line-height: 1.7;
+    margin-bottom: 40px;
+    margin-top: -10px;
+ }
+
+ .station-btn{
+    display: inline-block;
+    background: transparent;
+    color: #333;
+    padding: 10px 22px;
+    border-radius: 24px;
+    text-decoration: none;
+    margin-bottom: 30px;
+    transform: translateY(-2);
+    
+ }
+
+.station-btn:hover{
+
+ background: #1bd970;
+    transform: translateY(-2);
+    transition: 1.3s;
+}
+
+ .station-text h4{
+color: #0a0a0a;
+    line-height: 1.3;
+    margin-bottom: -2px;
+    font-size: 40px;
+    font-weight: 40px;
+    margin-top: -40px;
+    
+
+ }
+
+ .cto{
+    font-weight: 700px;
+    font-size: 14px;
+ }
+
+.pannel image{
+    width: 100%;
+    border-radius: 12px;
+} 
+
+.CTA{
+    background: #111;
+    text-align: center;
+    padding: 40px;
+    color: #f4f4f4;
+}
+ 
+.CTA h2{
+font-size: 37px;
+line-height: 1.3;
+margin-bottom: 20px;
+max-width: 700px;
+margin-left: auto;
+margin-right: auto;
+}
+
+.CTA p{
+    color: #bbb;
+    font-size: 17px;
+    margin-bottom: 30px;
+    margin-top: 30px;
+}
+
+.cta-btn{
+    background: #2ecc71;
+    color: white;
+    padding: 14px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 1.3s;
+    cursor: pointer;
+    margin-bottom: 14px;
+}
+
+.cta-btn:hover{
+    background: #1f8a4d;
+    transform: translateY(-2);
+
+}
+
+.footer{
+    background: #0a0a0a;
+    color: #aaa;
+    text-align: center;
+    font-size: 14px;
+}
+
+.nav a{
+    margin: 0 14px;
+    text-decoration: none;
+    color: #5e5656;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+@media (max-width:768px){
+.intro{
+    flex-direction: column;
+    text-align: center;
+}
+
+.intro-buttons{
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.intro message{
+    width: 100%;
+}
+
+}
+
+ @media (max-width:768px) {
+    .station container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+ }
+
+ @media (max-width:768px) {
+    .confidence text{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .confidence text h2,
+    .confidence text p{
+        width: 1000px;
+    }
+
+    .colaborators-container{
+        justify-content: center;
+    }
+      .Info{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+        width: 90%;
+      }
+ }
+
+ @media(max-width:768px) {
+    .Info{
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+ }
+ 
+ @media(max-width:768px) {
+    .logo{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+ }
